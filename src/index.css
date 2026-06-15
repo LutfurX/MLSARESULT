@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+@keyframes rgbGlow {
+  0% {
+    background-position: 0% 50%;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.7), 0 0 30px rgba(239, 68, 68, 0.4);
+  }
+  33% {
+    background-position: 50% 100%;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.7), 0 0 30px rgba(34, 197, 94, 0.4);
+  }
+  66% {
+    background-position: 100% 50%;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.7), 0 0 30px rgba(59, 130, 246, 0.4);
+  }
+  100% {
+    background-position: 0% 50%;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.7), 0 0 30px rgba(239, 68, 68, 0.4);
+  }
+}
+
+.animate-rgb-glow {
+  background: linear-gradient(270deg, #ef4444, #22c55e, #3b82f6, #ec4899, #ef4444);
+  background-size: 400% 400%;
+  animation: rgbGlow 8s ease infinite;
+}
+

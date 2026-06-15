@@ -138,8 +138,13 @@ export default function App() {
         
         {/* Header Section */}
         <header className="bg-zinc-900 rounded-2xl shadow-sm border border-zinc-800 p-8 text-center space-y-6 print:bg-white print:border-none print:shadow-none print:p-0">
-          <div className="inline-flex items-center justify-center p-3 bg-blue-900/30 text-blue-400 rounded-full mb-2 print:hidden">
-            <Trophy className="w-8 h-8" strokeWidth={2} />
+          <div className="inline-flex items-center justify-center mb-2">
+            <img 
+              src="https://files.catbox.moe/hnl0lv.jpg" 
+              alt="Moghalgaon Little Star Academy Logo" 
+              className="w-24 h-24 sm:w-28 sm:h-28 object-contain rounded-full shadow-lg border border-zinc-700/50"
+              referrerPolicy="no-referrer"
+            />
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white uppercase print:text-black">
             MLSA Result Generator
@@ -320,6 +325,15 @@ export default function App() {
           </div>
         )}
         
+        {/* Glowing RGB Footer */}
+        <footer className="mt-12 text-center print:hidden">
+          <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-extrabold text-white text-sm sm:text-base tracking-wide uppercase shadow-xl select-none animate-rgb-glow border border-white/20 transition-all hover:scale-105 duration-300">
+            <span className="drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+              Developed by Lutfur Rahman
+            </span>
+          </div>
+        </footer>
+
       </div>
     </div>
   );
