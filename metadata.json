@@ -1,0 +1,6 @@
+{
+  "name": "MLSA Result Generator",
+  "description": "একটি রেজাল্ট তৈরীর অ্যাপ্লিকেশন যেখানে জিপিএ এবং মার্কসের ভিত্তিতে মেধা স্থান (Merit List) গণনা করা হয়।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
